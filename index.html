@@ -11,7 +11,6 @@
       --navy: #141E38;
       --navy-hover: #22325C;
       --text-muted: #4A5568;
-      --accent-gold: #D97706;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,27 +31,15 @@
     /* Header / Hero */
     header {
       text-align: center;
-      padding: 40px 20px 30px;
+      padding: 32px 20px 28px;
     }
 
-    .star-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 64px;
-      height: 64px;
-      background-color: var(--navy);
-      color: var(--bg-greige);
-      border-radius: 16px;
-      font-size: 32px;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 8px;
+    .logo-img {
+      max-width: 300px;
+      width: 85%;
+      height: auto;
+      margin-bottom: 14px;
+      border-radius: 12px;
     }
 
     .tagline {
@@ -89,6 +76,10 @@
     .btn-secondary {
       border: 2px solid var(--navy);
       color: var(--navy);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(20, 30, 56, 0.06);
     }
 
     /* Sections */
@@ -154,9 +145,20 @@
       font-size: 0.95rem;
     }
 
+    /* Disclaimer Box */
+    .disclaimer {
+      margin-top: 36px;
+      background-color: rgba(20, 30, 56, 0.06);
+      border-left: 4px solid var(--navy);
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: var(--navy);
+    }
+
     footer {
       text-align: center;
-      margin-top: 48px;
+      margin-top: 32px;
       padding: 20px 0;
       font-size: 0.85rem;
       color: var(--text-muted);
@@ -166,12 +168,11 @@
 <body>
   <div class="container">
     <header>
-      <div class="star-badge">✦</div>
-      <h1>NorthStar Digital</h1>
+      <img src="logo.png" alt="NorthStar Digital Logo" class="logo-img" />
       <p class="tagline">Guiding Belizean businesses in the right digital direction. Clean designs, fast online delivery, zero hassle.</p>
       <div class="cta-group">
-        <a href="https://instagram.com" target="_blank" class="btn btn-primary">Message on Instagram</a>
-        <a href="mailto:northstardigital.bz@gmail.com" class="btn btn-secondary">Email Us</a>
+        <a href="https://www.instagram.com/northstardigital.bz/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Message on Instagram</a>
+        <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Email Us on Gmail</a>
       </div>
     </header>
 
@@ -191,15 +192,15 @@
             <h3>2. Promo Flyers &amp; Price Lists</h3>
             <span class="price">BZ$20 – BZ$35</span>
           </div>
-          <p>Eye-catching weekend specials, food menus, and service price lists sized cleanly for Facebook and WhatsApp.</p>
+          <p>Eye-catching weekend specials, food menus, and service price lists sized cleanly for Facebook, WhatsApp, Instagram, etc.</p>
         </div>
 
         <div class="card">
           <div class="card-header">
             <h3>3. Product Photo Cleanup</h3>
-            <span class="price">BZ$15 – BZ$25</span>
+            <span class="price">BZ$15 / 10 photos</span>
           </div>
-          <p>Distracting backgrounds removed and lighting enhanced so your products stand out like a professional store (per batch).</p>
+          <p>Distracting backgrounds removed and lighting enhanced so your products stand out like a professional store (10 photos per batch).</p>
         </div>
 
         <div class="card">
@@ -207,15 +208,15 @@
             <h3>4. Digital Invites &amp; Certificates</h3>
             <span class="price">BZ$15 – BZ$30</span>
           </div>
-          <p>Mobile-ready invitations for birthdays, baby showers, and fundraisers, plus printable club or sports certificates.</p>
+          <p>Mobile-ready invitations for birthdays, baby showers, and fundraisers, plus printable custom certificates.</p>
         </div>
 
         <div class="card">
           <div class="card-header">
-            <h3>5. Typing, PDFs &amp; Spreadsheets</h3>
+            <h3>5. Document Creation &amp; PDFs</h3>
             <span class="price">BZ$15 – BZ$35</span>
           </div>
-          <p>Handwritten notes converted into polished PDFs, plus simple auto-calculating sales and inventory trackers.</p>
+          <p>Handwritten notes converted into clean, polished digital documents and printable PDFs.</p>
         </div>
       </div>
     </section>
@@ -223,11 +224,15 @@
     <section>
       <h2>How Ordering Works</h2>
       <div class="steps">
-        <div class="step"><strong>1. Send Your Details:</strong> Message us on Instagram, Facebook, or email with what you need.</div>
+        <div class="step"><strong>1. Send Your Details:</strong> Message us on Instagram or email us at <strong>northstardigital.bz@gmail.com</strong> with what you need.</div>
         <div class="step"><strong>2. Preview &amp; Pay:</strong> Review your watermarked preview and send payment easily via <strong>DigiWallet</strong>.</div>
         <div class="step"><strong>3. Instant Delivery:</strong> Receive your high-resolution, unwatermarked files straight to your phone or email.</div>
       </div>
     </section>
+
+    <div class="disclaimer">
+      <strong>Please Note:</strong> This is a student-run creative project by a young entrepreneur gaining real-world experience—not a registered commercial agency. All sales are final (<strong>no refunds</strong>). Thank you for your support and respect!
+    </div>
 
     <footer>
       <p>NorthStar Digital • Belmopan, Belize • 100% Digital Delivery</p>
